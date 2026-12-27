@@ -1,0 +1,6 @@
+name = "PanelProofs"
+defaultTargets = ["PanelProofs"]
+
+[[lean_lib]]
+name = "PanelProofs"
+roots = ["Aligned", "Recognition", "Almost", "Clique", "ThreeCNF", "TwoCNF", "Width", "Membership", "Dichotomy", "Circuits", "Boxes", "Grid"]
