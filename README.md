@@ -1,8 +1,8 @@
 # The complexity of voter deletion near alignment
 
-**[Read the preprint (PDF)](preprint.pdf)** · [Verification archive on Zenodo](https://doi.org/10.5281/zenodo.25689066)
+**[Read the preprint (PDF)](preprint.pdf)** · [Preprint DOI](https://doi.org/10.5281/zenodo.25763663) · [Verification archive on Zenodo](https://doi.org/10.5281/zenodo.25689066)
 
-**Anup Kumar** · [ORCID 0009-0006-0409-2784](https://orcid.org/0009-0006-0409-2784)
+**Anup Kumar** · [ORCID 0009-0006-0409-2784](https://orcid.org/0009-0006-0409-2784) · [Google Scholar](https://scholar.google.com/citations?user=2La1zGoAAAAJ)
 
 Lean 4 proofs and executable checks for the paper of the same title. A committee votes on binary issues by strict majority. The question is whether deleting voters can make a given Boolean condition true. The parameter is the minimum number of voters one must set aside to order the rest with at most one change per issue. Those exceptions remain eligible for the final vote.
 
@@ -41,6 +41,6 @@ See [CITATION.cff](CITATION.cff) for software citation metadata. The verificatio
 
 ## Citing the preprint
 
-Kumar, Anup (2026). *[The complexity of voter deletion near alignment](preprint.pdf)*. Preprint.
+Kumar, Anup (2026). *[The complexity of voter deletion near alignment](preprint.pdf)*. Zenodo preprint. [doi:10.5281/zenodo.25763663](https://doi.org/10.5281/zenodo.25763663).
 
-The DOI above identifies the verification software. The MIT license covers the code. The manuscript is © 2026 Anup Kumar and is available to read without a separate reuse license.
+The manuscript is © 2026 Anup Kumar, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [verification software](https://doi.org/10.5281/zenodo.25689066) has its own DOI and remains [MIT-licensed](LICENSE).
