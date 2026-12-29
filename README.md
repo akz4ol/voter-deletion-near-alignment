@@ -1,6 +1,8 @@
 # The complexity of voter deletion near alignment
 
-**Anup Kumar** · Independent Researcher
+**[Read the preprint (PDF)](preprint.pdf)** · [Verification archive on Zenodo](https://doi.org/10.5281/zenodo.25689066)
+
+**Anup Kumar** · [ORCID 0009-0006-0409-2784](https://orcid.org/0009-0006-0409-2784)
 
 Lean 4 proofs and executable checks for the paper of the same title. A committee votes on binary issues by strict majority. The question is whether deleting voters can make a given Boolean condition true. The parameter is the minimum number of voters one must set aside to order the rest with at most one change per issue. Those exceptions remain eligible for the final vote.
 
@@ -35,4 +37,10 @@ The Lean development checks central decision equivalences and selected size boun
 
 OpenAI’s ChatGPT and Codex assisted with literature searches, proposing and developing reductions and proofs, writing and debugging Lean code, preparing executable tests, and drafting and revising the manuscript and documentation.
 
-See [CITATION.cff](CITATION.cff) for software citation metadata. This repository is distributed under the [MIT License](LICENSE).
+See [CITATION.cff](CITATION.cff) for software citation metadata. The verification software is distributed under the [MIT License](LICENSE).
+
+## Citing the preprint
+
+Kumar, Anup (2026). *[The complexity of voter deletion near alignment](preprint.pdf)*. Preprint.
+
+The DOI above identifies the verification software. The MIT license covers the code. The manuscript is © 2026 Anup Kumar and is available to read without a separate reuse license.
