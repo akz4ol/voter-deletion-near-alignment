@@ -5,8 +5,10 @@ title: "The complexity of voter deletion near alignment — verification artifac
 authors:
   - family-names: Kumar
     given-names: Anup
+    orcid: "https://orcid.org/0009-0006-0409-2784"
     affiliation: Independent Researcher
 license: MIT
 repository-code: "https://github.com/akz4ol/voter-deletion-near-alignment"
 version: "1.0.0"
 date-released: 2026-12-27
+doi: "10.5281/zenodo.25689066"
